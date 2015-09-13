@@ -33,11 +33,11 @@ Finally we just need to define the fields that we want to keep record of inside 
 ```
 embarazo_id	uuid
 fecha		datetime
-eg		int
-ee		int
-ta		int
+eg		string
+au		float
+ta		float
 peso		float
 present		int
-ff		int
-edemas		int
+ff		string
+edemas		string
 ```
