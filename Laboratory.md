@@ -36,7 +36,7 @@ fecha		datetime
 hb		float
 htc		float
 vdrl		string
-glicemia	string
+glicemia	float
 orina		string
 heces		string
 ```
