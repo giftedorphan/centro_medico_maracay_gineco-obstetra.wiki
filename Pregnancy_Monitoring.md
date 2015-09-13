@@ -38,6 +38,6 @@ au		float
 ta		float
 peso		float
 present		string
-ff		string
+ff		int
 edemas		string
 ```
