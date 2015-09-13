@@ -37,7 +37,7 @@ eg		string
 au		float
 ta		float
 peso		float
-present		int
+present		string
 ff		string
 edemas		string
 ```
